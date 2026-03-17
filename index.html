@@ -8,4 +8,221 @@
 <body>
     
 </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TrainerX - Elite Female Fitness Coach at Afrofit Gym TRM. Personal training, custom meal plans, and transformative results.">
+    <meta name="keywords" content="fitness trainer, personal trainer, Afrofit Gym, TRM, female coach, Nairobi fitness">
+    <title>TrainerX - Elite Fitness Coach | Afrofit Gym TRM</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-dumbbell"></i>
+                <span>TrainerX</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#programs" class="nav-link">Programs</a>
+                <a href="#meal-plans" class="nav-link">Meal Plans</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-trophy"></i>
+                <span>#1 Female Coach in TRM</span>
+            </div>
+            <h1 class="hero-title">
+                Transform Your Body.<br>
+                <span class="gradient-text">Elevate Your Life.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Elite personal training, custom meal plans, and unwavering support at Afrofit Gym TRM
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="bookConsultation()">
+                    <i class="fab fa-whatsapp"></i>
+                    Book Free Consultation
+                </button>
+                <button class="btn btn-secondary" onclick="scrollToSection('programs')">
+                    View Programs
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Clients Trained</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">8+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="section programs-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Training Programs</h2>
+                <p class="section-subtitle">Tailored programs designed for your unique goals</p>
+            </div>
+            <div class="programs-grid" id="programsGrid">
+                <!-- Programs loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Meal Plans Section -->
+    <section id="meal-plans" class="section meal-plans-section">
+        <div class="container">
+            <div class="section-header">
+                <i class="fas fa-apple-alt section-icon"></i>
+                <h2 class="section-title">Custom Meal Plans</h2>
+                <p class="section-subtitle">Nutrition strategies that fuel your transformation</p>
+            </div>
+            <div class="meal-plans-grid" id="mealPlansGrid">
+                <!-- Meal plans loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section class="section bmi-section">
+        <div class="container">
+            <div class="bmi-calculator">
+                <h3 class="bmi-title">BMI Calculator</h3>
+                <div class="bmi-inputs">
+                    <div class="input-group">
+                        <label>Weight (kg)</label>
+                        <input type="number" id="bmiWeight" placeholder="70">
+                    </div>
+                    <div class="input-group">
+                        <label>Height (cm)</label>
+                        <input type="number" id="bmiHeight" placeholder="170">
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-block" onclick="calculateBMI()">
+                    Calculate BMI
+                </button>
+                <div id="bmiResult" class="bmi-result hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-content">
+                <i class="fas fa-award section-icon"></i>
+                <h2 class="section-title">Meet TrainerX</h2>
+                <p class="about-text">
+                    With over 8 years of elite training experience and 500+ transformed lives, I'm not just a trainer—I'm your partner in achieving the impossible. 
+                    Certified in advanced strength training, sports nutrition, and behavioral coaching, I bring science-backed methods and relentless dedication to every session.
+                </p>
+                <div class="certifications-grid">
+                    <div class="cert-card">
+                        <i class="fas fa-award"></i>
+                        <div class="cert-title">Certified Personal Trainer</div>
+                        <div class="cert-subtitle">NASM & ACE Certified</div>
+                    </div>
+                    <div class="cert-card">
+                        <i class="fas fa-apple-alt"></i>
+                        <div class="cert-title">Nutrition Specialist</div>
+                        <div class="cert-subtitle">Precision Nutrition L1</div>
+                    </div>
+                    <div class="cert-card">
+                        <i class="fas fa-chart-line"></i>
+                        <div class="cert-title">Behavior Coach</div>
+                        <div class="cert-subtitle">Mindset & Habit Formation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <i class="fas fa-star section-icon"></i>
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Real people. Real results.</p>
+            </div>
+            <div class="testimonials-grid" id="testimonialsGrid">
+                <!-- Testimonials loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Ready to Start?</h2>
+            <div class="contact-grid">
+                <a href="https://wa.me/254701868583" target="_blank" class="contact-card whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <div class="contact-title">WhatsApp</div>
+                    <div class="contact-subtitle">Instant Response</div>
+                </a>
+                <a href="tel:+254701868583" class="contact-card phone">
+                    <i class="fas fa-phone"></i>
+                    <div class="contact-title">Call Now</div>
+                    <div class="contact-subtitle">+254 701 868 583</div>
+                </a>
+                <a href="https://maps.app.goo.gl/s9zhdnrxJyHfBFNU9" target="_blank" class="contact-card location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="contact-title">Visit Us</div>
+                    <div class="contact-subtitle">Afrofit Gym TRM</div>
+                </a>
+            </div>
+            <button class="btn btn-cta" onclick="bookConsultation()">
+                Book Your Free Consultation Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 TrainerX - Afrofit Gym TRM. All rights reserved.</p>
+            <p class="footer-tagline">Transform Your Body. Elevate Your Life.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/254701868583" target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Program Modal -->
+    <div id="programModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
